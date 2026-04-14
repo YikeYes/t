@@ -1,0 +1,6 @@
+name: 基础操作
+commands:
+  - name: 初始化仓库
+    cmd: git init
+  - name: 克隆仓库
+    cmd: git clone <url>
